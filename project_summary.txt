@@ -1,0 +1,15 @@
+daftar commit:
+commit1: 8d8b6ce world
+commit2: e82d80b perubahan1
+commit3: 447368b file baru
+
+jumlah file 
+css:2
+html:2
+
+jumlah file yg di lacak git:
+index.html
+index_baru.html
+style.css
+style_baru.css
+
